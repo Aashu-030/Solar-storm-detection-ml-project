@@ -1,0 +1,2571 @@
+{
+  "generated_utc": "2026-11-26T17:10:54Z",
+  "dataset_source": "cached_multiyear_omni2",
+  "prediction_mode": "physics_guided_residual_obrien_mcpherron",
+  "total_hours": 96414,
+  "train_hours": 70122,
+  "calibration_hours": 8760,
+  "holdout_test_hours": 17532,
+  "date_range": {
+    "start": "2014-01-01 06:00:00",
+    "end": "2024-12-31 11:00:00",
+    "holdout_start": "2023-01-01 00:00:00",
+    "holdout_end": "2024-12-31 11:00:00"
+  },
+  "horizons": [
+    "t+1h",
+    "t+3h",
+    "t+6h",
+    "t+12h"
+  ],
+  "models": [
+    "Persistence",
+    "O'Brien-McPherron Physics ODE",
+    "LightGBM",
+    "XGBoost",
+    "PyTorch Temporal GRU",
+    "Stacking Ensemble"
+  ],
+  "per_horizon_metrics": {
+    "t+1h": {
+      "Persistence": {
+        "rmse": 5.1893,
+        "mae": 3.149,
+        "r2": 0.9602,
+        "storm_rmse": 13.2571,
+        "skill_score_persistence": 0.0,
+        "precision": 90.16,
+        "recall": 90.16,
+        "f1": 90.16,
+        "tss": 0.8956,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 907,
+        "conformal_coverage_95": 89.5
+      },
+      "O'Brien-McPherron Physics ODE": {
+        "rmse": 4.4131,
+        "mae": 2.8264,
+        "r2": 0.9712,
+        "storm_rmse": 10.538,
+        "skill_score_persistence": 0.2768,
+        "precision": 92.25,
+        "recall": 89.96,
+        "f1": 91.09,
+        "tss": 0.895,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 905,
+        "conformal_coverage_95": 91.92
+      },
+      "LightGBM": {
+        "rmse": 4.0231,
+        "mae": 2.5612,
+        "r2": 0.9761,
+        "storm_rmse": 9.6614,
+        "skill_score_persistence": 0.399,
+        "precision": 93.91,
+        "recall": 88.97,
+        "f1": 91.37,
+        "tss": 0.8862,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 895,
+        "conformal_coverage_95": 93.51
+      },
+      "XGBoost": {
+        "rmse": 3.9918,
+        "mae": 2.5489,
+        "r2": 0.9764,
+        "storm_rmse": 9.505,
+        "skill_score_persistence": 0.4083,
+        "precision": 94.06,
+        "recall": 89.76,
+        "f1": 91.86,
+        "tss": 0.8942,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 903,
+        "conformal_coverage_95": 93.73
+      },
+      "PyTorch Temporal GRU": {
+        "rmse": 4.2018,
+        "mae": 2.7094,
+        "r2": 0.9739,
+        "storm_rmse": 9.9851,
+        "skill_score_persistence": 0.3444,
+        "precision": 93.46,
+        "recall": 89.46,
+        "f1": 91.42,
+        "tss": 0.8908,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 900,
+        "conformal_coverage_95": 93.13
+      },
+      "Stacking Ensemble": {
+        "rmse": 3.9868,
+        "mae": 2.5441,
+        "r2": 0.9765,
+        "storm_rmse": 9.6431,
+        "skill_score_persistence": 0.4097,
+        "precision": 94.75,
+        "recall": 87.87,
+        "f1": 91.18,
+        "tss": 0.8758,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 884,
+        "conformal_coverage_95": 93.85,
+        "quiet_margin_nT": 6.405,
+        "disturbed_margin_nT": 12.626
+      }
+    },
+    "t+3h": {
+      "Persistence": {
+        "rmse": 10.644,
+        "mae": 6.4524,
+        "r2": 0.8324,
+        "storm_rmse": 30.4098,
+        "skill_score_persistence": 0.0,
+        "precision": 80.22,
+        "recall": 80.22,
+        "f1": 80.22,
+        "tss": 0.7901,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 807,
+        "conformal_coverage_95": 90.58
+      },
+      "O'Brien-McPherron Physics ODE": {
+        "rmse": 10.0091,
+        "mae": 6.3279,
+        "r2": 0.8518,
+        "storm_rmse": 26.0592,
+        "skill_score_persistence": 0.1157,
+        "precision": 78.35,
+        "recall": 81.31,
+        "f1": 79.8,
+        "tss": 0.7994,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 818,
+        "conformal_coverage_95": 90.45
+      },
+      "LightGBM": {
+        "rmse": 8.9822,
+        "mae": 5.6084,
+        "r2": 0.8806,
+        "storm_rmse": 24.2456,
+        "skill_score_persistence": 0.2879,
+        "precision": 87.93,
+        "recall": 76.74,
+        "f1": 81.95,
+        "tss": 0.761,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 772,
+        "conformal_coverage_95": 93.37
+      },
+      "XGBoost": {
+        "rmse": 8.9969,
+        "mae": 5.5985,
+        "r2": 0.8802,
+        "storm_rmse": 24.2276,
+        "skill_score_persistence": 0.2855,
+        "precision": 88.54,
+        "recall": 78.33,
+        "f1": 83.12,
+        "tss": 0.7771,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 788,
+        "conformal_coverage_95": 93.41
+      },
+      "PyTorch Temporal GRU": {
+        "rmse": 9.0988,
+        "mae": 5.6342,
+        "r2": 0.8775,
+        "storm_rmse": 25.5972,
+        "skill_score_persistence": 0.2693,
+        "precision": 90.77,
+        "recall": 74.25,
+        "f1": 81.68,
+        "tss": 0.7379,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 747,
+        "conformal_coverage_95": 93.22
+      },
+      "Stacking Ensemble": {
+        "rmse": 8.8971,
+        "mae": 5.4412,
+        "r2": 0.8829,
+        "storm_rmse": 25.0114,
+        "skill_score_persistence": 0.3013,
+        "precision": 91.55,
+        "recall": 74.35,
+        "f1": 82.06,
+        "tss": 0.7394,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 748,
+        "conformal_coverage_95": 93.58,
+        "quiet_margin_nT": 13.414,
+        "disturbed_margin_nT": 23.016
+      }
+    },
+    "t+6h": {
+      "Persistence": {
+        "rmse": 15.7504,
+        "mae": 9.1826,
+        "r2": 0.633,
+        "storm_rmse": 49.1608,
+        "skill_score_persistence": 0.0,
+        "precision": 70.08,
+        "recall": 70.08,
+        "f1": 70.08,
+        "tss": 0.6826,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 705,
+        "conformal_coverage_95": 89.84
+      },
+      "O'Brien-McPherron Physics ODE": {
+        "rmse": 15.7395,
+        "mae": 9.7216,
+        "r2": 0.6335,
+        "storm_rmse": 43.0002,
+        "skill_score_persistence": 0.0014,
+        "precision": 59.83,
+        "recall": 70.48,
+        "f1": 64.72,
+        "tss": 0.676,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 709,
+        "conformal_coverage_95": 86.57
+      },
+      "LightGBM": {
+        "rmse": 13.2358,
+        "mae": 7.8604,
+        "r2": 0.7408,
+        "storm_rmse": 39.6543,
+        "skill_score_persistence": 0.2938,
+        "precision": 82.46,
+        "recall": 64.02,
+        "f1": 72.08,
+        "tss": 0.6319,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 644,
+        "conformal_coverage_95": 92.44
+      },
+      "XGBoost": {
+        "rmse": 13.2003,
+        "mae": 7.8376,
+        "r2": 0.7422,
+        "storm_rmse": 39.5729,
+        "skill_score_persistence": 0.2976,
+        "precision": 83.83,
+        "recall": 63.92,
+        "f1": 72.53,
+        "tss": 0.6317,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 643,
+        "conformal_coverage_95": 92.42
+      },
+      "PyTorch Temporal GRU": {
+        "rmse": 13.3063,
+        "mae": 7.8033,
+        "r2": 0.738,
+        "storm_rmse": 41.4618,
+        "skill_score_persistence": 0.2863,
+        "precision": 87.64,
+        "recall": 56.36,
+        "f1": 68.6,
+        "tss": 0.5588,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 567,
+        "conformal_coverage_95": 92.62
+      },
+      "Stacking Ensemble": {
+        "rmse": 13.0955,
+        "mae": 7.5386,
+        "r2": 0.7463,
+        "storm_rmse": 41.062,
+        "skill_score_persistence": 0.3087,
+        "precision": 88.0,
+        "recall": 56.86,
+        "f1": 69.08,
+        "tss": 0.5639,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 572,
+        "conformal_coverage_95": 93.14,
+        "quiet_margin_nT": 18.062,
+        "disturbed_margin_nT": 32.524
+      }
+    },
+    "t+12h": {
+      "Persistence": {
+        "rmse": 22.3643,
+        "mae": 12.3389,
+        "r2": 0.2601,
+        "storm_rmse": 75.6785,
+        "skill_score_persistence": 0.0,
+        "precision": 54.17,
+        "recall": 54.17,
+        "f1": 54.17,
+        "tss": 0.5139,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 545,
+        "conformal_coverage_95": 87.65
+      },
+      "O'Brien-McPherron Physics ODE": {
+        "rmse": 24.0966,
+        "mae": 14.5584,
+        "r2": 0.141,
+        "storm_rmse": 68.4867,
+        "skill_score_persistence": -0.1609,
+        "precision": 35.24,
+        "recall": 53.78,
+        "f1": 42.58,
+        "tss": 0.4776,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 541,
+        "conformal_coverage_95": 80.24
+      },
+      "LightGBM": {
+        "rmse": 18.8584,
+        "mae": 10.4775,
+        "r2": 0.4739,
+        "storm_rmse": 62.4666,
+        "skill_score_persistence": 0.289,
+        "precision": 75.27,
+        "recall": 42.05,
+        "f1": 53.95,
+        "tss": 0.4121,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 423,
+        "conformal_coverage_95": 90.89
+      },
+      "XGBoost": {
+        "rmse": 18.8381,
+        "mae": 10.4905,
+        "r2": 0.475,
+        "storm_rmse": 62.4338,
+        "skill_score_persistence": 0.2905,
+        "precision": 75.04,
+        "recall": 41.55,
+        "f1": 53.49,
+        "tss": 0.4071,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 418,
+        "conformal_coverage_95": 90.83
+      },
+      "PyTorch Temporal GRU": {
+        "rmse": 18.7953,
+        "mae": 10.2251,
+        "r2": 0.4774,
+        "storm_rmse": 64.3149,
+        "skill_score_persistence": 0.2937,
+        "precision": 83.33,
+        "recall": 37.28,
+        "f1": 51.51,
+        "tss": 0.3682,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 375,
+        "conformal_coverage_95": 91.43
+      },
+      "Stacking Ensemble": {
+        "rmse": 18.7043,
+        "mae": 10.1182,
+        "r2": 0.4824,
+        "storm_rmse": 63.9501,
+        "skill_score_persistence": 0.3005,
+        "precision": 85.23,
+        "recall": 37.28,
+        "f1": 51.87,
+        "tss": 0.3688,
+        "storm_hours_actual": 1006,
+        "storm_hours_detected": 375,
+        "conformal_coverage_95": 91.71,
+        "quiet_margin_nT": 22.003,
+        "disturbed_margin_nT": 34.884
+      }
+    }
+  },
+  "mondrian_conformal": {
+    "Dst_t+1h": {
+      "margin_nT": 6.532,
+      "quiet_margin_nT": 6.405,
+      "disturbed_margin_nT": 12.626,
+      "empirical_coverage": 93.85,
+      "quiet_coverage": 94.08,
+      "disturbed_coverage": 83.46
+    },
+    "Dst_t+3h": {
+      "margin_nT": 13.666,
+      "quiet_margin_nT": 13.414,
+      "disturbed_margin_nT": 23.016,
+      "empirical_coverage": 93.58,
+      "quiet_coverage": 93.97,
+      "disturbed_coverage": 76.12
+    },
+    "Dst_t+6h": {
+      "margin_nT": 18.236,
+      "quiet_margin_nT": 18.062,
+      "disturbed_margin_nT": 32.524,
+      "empirical_coverage": 93.14,
+      "quiet_coverage": 93.54,
+      "disturbed_coverage": 75.07
+    },
+    "Dst_t+12h": {
+      "margin_nT": 22.083,
+      "quiet_margin_nT": 22.003,
+      "disturbed_margin_nT": 34.884,
+      "empirical_coverage": 91.71,
+      "quiet_coverage": 92.03,
+      "disturbed_coverage": 77.17
+    }
+  },
+  "walk_forward_cv": [
+    {
+      "fold": "Fold 1 (Val 2017-2018)",
+      "train_hours": 26298,
+      "val_hours": 17520,
+      "t+1h_rmse": 3.1779,
+      "t+1h_r2": 0.9557,
+      "t+1h_skill_vs_pers": 0.3015,
+      "t+6h_rmse": 8.4253,
+      "t+6h_r2": 0.6889
+    },
+    {
+      "fold": "Fold 2 (Val 2019-2020)",
+      "train_hours": 43818,
+      "val_hours": 17544,
+      "t+1h_rmse": 2.3795,
+      "t+1h_r2": 0.9465,
+      "t+1h_skill_vs_pers": 0.3151,
+      "t+6h_rmse": 6.4522,
+      "t+6h_r2": 0.6067
+    },
+    {
+      "fold": "Fold 3 (Val 2021)",
+      "train_hours": 61362,
+      "val_hours": 8760,
+      "t+1h_rmse": 2.8958,
+      "t+1h_r2": 0.9466,
+      "t+1h_skill_vs_pers": 0.3448,
+      "t+6h_rmse": 7.9809,
+      "t+6h_r2": 0.5942
+    },
+    {
+      "fold": "Fold 4 (Val 2022)",
+      "train_hours": 70122,
+      "val_hours": 8760,
+      "t+1h_rmse": 3.2139,
+      "t+1h_r2": 0.9565,
+      "t+1h_skill_vs_pers": 0.3884,
+      "t+6h_rmse": 9.4812,
+      "t+6h_r2": 0.6215
+    },
+    {
+      "fold": "2023-2024 Hold-Out (Unseen)",
+      "train_hours": 70122,
+      "val_hours": 17532,
+      "t+1h_rmse": 3.9868,
+      "t+1h_r2": 0.9765,
+      "t+1h_skill_vs_pers": 0.4097,
+      "t+6h_rmse": 13.0955,
+      "t+6h_r2": 0.7463
+    }
+  ],
+  "parity_scatter_samples": [
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-01-01T00:00:00Z",
+      "actual_dst": -21.0,
+      "predicted_dst": -22.79,
+      "persistence_dst": -23.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-01-04T06:00:00Z",
+      "actual_dst": -54.0,
+      "predicted_dst": -52.15,
+      "persistence_dst": -45.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-01-18T22:00:00Z",
+      "actual_dst": -14.0,
+      "predicted_dst": -10.61,
+      "persistence_dst": -13.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-02-05T14:00:00Z",
+      "actual_dst": 16.0,
+      "predicted_dst": 12.5,
+      "persistence_dst": 13.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-02-24T02:00:00Z",
+      "actual_dst": 3.0,
+      "predicted_dst": -1.34,
+      "persistence_dst": -1.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-02-26T23:00:00Z",
+      "actual_dst": -53.0,
+      "predicted_dst": -48.24,
+      "persistence_dst": -56.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-02-28T05:00:00Z",
+      "actual_dst": -77.0,
+      "predicted_dst": -74.65,
+      "persistence_dst": -80.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-03-15T19:00:00Z",
+      "actual_dst": 3.0,
+      "predicted_dst": -2.47,
+      "persistence_dst": 4.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-03-24T02:00:00Z",
+      "actual_dst": -144.0,
+      "predicted_dst": -158.67,
+      "persistence_dst": -163.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-04-03T21:00:00Z",
+      "actual_dst": -25.0,
+      "predicted_dst": -23.22,
+      "persistence_dst": -26.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-04-21T13:00:00Z",
+      "actual_dst": -1.0,
+      "predicted_dst": 0.29,
+      "persistence_dst": 0.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-04-23T22:00:00Z",
+      "actual_dst": -140.0,
+      "predicted_dst": -138.7,
+      "persistence_dst": -149.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-04-25T03:00:00Z",
+      "actual_dst": -61.0,
+      "predicted_dst": -54.71,
+      "persistence_dst": -57.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-05-11T09:00:00Z",
+      "actual_dst": -2.0,
+      "predicted_dst": -2.3,
+      "persistence_dst": -3.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-05-29T08:00:00Z",
+      "actual_dst": 3.0,
+      "predicted_dst": -0.15,
+      "persistence_dst": 0.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-06-16T00:00:00Z",
+      "actual_dst": -45.0,
+      "predicted_dst": -44.21,
+      "persistence_dst": -41.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-06-16T08:00:00Z",
+      "actual_dst": -72.0,
+      "predicted_dst": -62.27,
+      "persistence_dst": -68.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-07-04T12:00:00Z",
+      "actual_dst": 5.0,
+      "predicted_dst": 3.24,
+      "persistence_dst": 3.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-07-22T04:00:00Z",
+      "actual_dst": -20.0,
+      "predicted_dst": -18.64,
+      "persistence_dst": -20.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-08-05T15:00:00Z",
+      "actual_dst": -68.0,
+      "predicted_dst": -62.97,
+      "persistence_dst": -68.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-08-09T14:00:00Z",
+      "actual_dst": -2.0,
+      "predicted_dst": -3.71,
+      "persistence_dst": -2.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-08-27T06:00:00Z",
+      "actual_dst": -15.0,
+      "predicted_dst": -8.48,
+      "persistence_dst": -10.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-09-14T18:00:00Z",
+      "actual_dst": -26.0,
+      "predicted_dst": -28.74,
+      "persistence_dst": -19.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-09-18T23:00:00Z",
+      "actual_dst": -51.0,
+      "predicted_dst": -52.96,
+      "persistence_dst": -52.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-10-03T17:00:00Z",
+      "actual_dst": -36.0,
+      "predicted_dst": -35.1,
+      "persistence_dst": -38.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-10-21T04:00:00Z",
+      "actual_dst": -76.0,
+      "predicted_dst": -67.32,
+      "persistence_dst": -66.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-10-22T01:00:00Z",
+      "actual_dst": -41.0,
+      "predicted_dst": -32.84,
+      "persistence_dst": -34.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-11-05T20:00:00Z",
+      "actual_dst": -159.0,
+      "predicted_dst": -147.79,
+      "persistence_dst": -149.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-11-07T02:00:00Z",
+      "actual_dst": -62.0,
+      "predicted_dst": -61.29,
+      "persistence_dst": -64.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-11-11T00:00:00Z",
+      "actual_dst": -15.0,
+      "predicted_dst": -12.87,
+      "persistence_dst": -12.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-11-26T05:00:00Z",
+      "actual_dst": -62.0,
+      "predicted_dst": -58.44,
+      "persistence_dst": -61.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-11-29T15:00:00Z",
+      "actual_dst": -8.0,
+      "predicted_dst": -9.55,
+      "persistence_dst": -12.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-12-02T13:00:00Z",
+      "actual_dst": -61.0,
+      "predicted_dst": -59.96,
+      "persistence_dst": -65.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2023-12-19T08:00:00Z",
+      "actual_dst": -31.0,
+      "predicted_dst": -28.41,
+      "persistence_dst": -30.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-01-06T00:00:00Z",
+      "actual_dst": -10.0,
+      "predicted_dst": -8.37,
+      "persistence_dst": -8.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-01-23T16:00:00Z",
+      "actual_dst": 5.0,
+      "predicted_dst": 3.16,
+      "persistence_dst": 4.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-02-10T07:00:00Z",
+      "actual_dst": 17.0,
+      "predicted_dst": 20.94,
+      "persistence_dst": 22.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-02-27T23:00:00Z",
+      "actual_dst": -3.0,
+      "predicted_dst": -5.85,
+      "persistence_dst": -7.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-03-03T22:00:00Z",
+      "actual_dst": -81.0,
+      "predicted_dst": -73.67,
+      "persistence_dst": -81.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-03-17T08:00:00Z",
+      "actual_dst": 10.0,
+      "predicted_dst": 7.8,
+      "persistence_dst": 7.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-03-24T08:00:00Z",
+      "actual_dst": -53.0,
+      "predicted_dst": -53.07,
+      "persistence_dst": -54.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-03-25T19:00:00Z",
+      "actual_dst": -66.0,
+      "predicted_dst": -63.88,
+      "persistence_dst": -68.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-04-06T10:00:00Z",
+      "actual_dst": -15.0,
+      "predicted_dst": -13.89,
+      "persistence_dst": -14.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-04-20T01:00:00Z",
+      "actual_dst": -66.0,
+      "predicted_dst": -59.81,
+      "persistence_dst": -63.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-04-25T20:00:00Z",
+      "actual_dst": -5.0,
+      "predicted_dst": -3.84,
+      "persistence_dst": -3.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-05-02T23:00:00Z",
+      "actual_dst": -55.0,
+      "predicted_dst": -52.38,
+      "persistence_dst": -53.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-05-11T19:00:00Z",
+      "actual_dst": -190.0,
+      "predicted_dst": -194.67,
+      "persistence_dst": -198.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-05-13T01:00:00Z",
+      "actual_dst": -83.0,
+      "predicted_dst": -78.7,
+      "persistence_dst": -76.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-05-16T14:00:00Z",
+      "actual_dst": -73.0,
+      "predicted_dst": -65.12,
+      "persistence_dst": -71.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-05-18T10:00:00Z",
+      "actual_dst": -68.0,
+      "predicted_dst": -63.48,
+      "persistence_dst": -67.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-05-19T02:00:00Z",
+      "actual_dst": -37.0,
+      "predicted_dst": -33.68,
+      "persistence_dst": -34.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-06-05T18:00:00Z",
+      "actual_dst": -12.0,
+      "predicted_dst": -10.35,
+      "persistence_dst": -9.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-06-23T09:00:00Z",
+      "actual_dst": -5.0,
+      "predicted_dst": -7.06,
+      "persistence_dst": 3.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-06-29T01:00:00Z",
+      "actual_dst": -61.0,
+      "predicted_dst": -61.62,
+      "persistence_dst": -64.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-07-12T07:00:00Z",
+      "actual_dst": -2.0,
+      "predicted_dst": -2.2,
+      "persistence_dst": -2.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-07-30T00:00:00Z",
+      "actual_dst": 27.0,
+      "predicted_dst": 22.5,
+      "persistence_dst": 20.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-08-12T04:00:00Z",
+      "actual_dst": -125.0,
+      "predicted_dst": -97.92,
+      "persistence_dst": -87.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-08-13T09:00:00Z",
+      "actual_dst": -69.0,
+      "predicted_dst": -66.85,
+      "persistence_dst": -74.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-08-19T05:00:00Z",
+      "actual_dst": 5.0,
+      "predicted_dst": 2.38,
+      "persistence_dst": 3.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-09-06T14:00:00Z",
+      "actual_dst": 12.0,
+      "predicted_dst": 8.84,
+      "persistence_dst": 8.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-09-12T07:00:00Z",
+      "actual_dst": -67.0,
+      "predicted_dst": -45.2,
+      "persistence_dst": -23.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-09-13T13:00:00Z",
+      "actual_dst": -74.0,
+      "predicted_dst": -65.58,
+      "persistence_dst": -71.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-09-14T18:00:00Z",
+      "actual_dst": -51.0,
+      "predicted_dst": -49.49,
+      "persistence_dst": -52.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-09-17T20:00:00Z",
+      "actual_dst": -76.0,
+      "predicted_dst": -69.58,
+      "persistence_dst": -78.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-09-28T15:00:00Z",
+      "actual_dst": -14.0,
+      "predicted_dst": -15.16,
+      "persistence_dst": -11.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-10-08T05:00:00Z",
+      "actual_dst": -136.0,
+      "predicted_dst": -129.19,
+      "persistence_dst": -136.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-10-09T11:00:00Z",
+      "actual_dst": -52.0,
+      "predicted_dst": -53.62,
+      "persistence_dst": -57.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-10-11T17:00:00Z",
+      "actual_dst": -109.0,
+      "predicted_dst": -111.21,
+      "persistence_dst": -118.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-10-20T08:00:00Z",
+      "actual_dst": -1.0,
+      "predicted_dst": -3.22,
+      "persistence_dst": -3.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-11-06T23:00:00Z",
+      "actual_dst": -1.0,
+      "predicted_dst": -0.61,
+      "persistence_dst": 0.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-11-09T11:00:00Z",
+      "actual_dst": -101.0,
+      "predicted_dst": -96.83,
+      "persistence_dst": -90.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-11-10T22:00:00Z",
+      "actual_dst": -55.0,
+      "predicted_dst": -52.14,
+      "persistence_dst": -57.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-11-26T03:00:00Z",
+      "actual_dst": -1.0,
+      "predicted_dst": -4.1,
+      "persistence_dst": -5.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-12-13T19:00:00Z",
+      "actual_dst": -11.0,
+      "predicted_dst": -12.3,
+      "persistence_dst": -13.0
+    },
+    {
+      "horizon": "t+1h",
+      "timestamp": "2024-12-31T11:00:00Z",
+      "actual_dst": -9.0,
+      "predicted_dst": -4.83,
+      "persistence_dst": -8.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-01-01T00:00:00Z",
+      "actual_dst": -26.0,
+      "predicted_dst": -20.94,
+      "persistence_dst": -23.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-01-04T04:00:00Z",
+      "actual_dst": -54.0,
+      "predicted_dst": -48.43,
+      "persistence_dst": -36.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-01-18T22:00:00Z",
+      "actual_dst": -16.0,
+      "predicted_dst": -8.84,
+      "persistence_dst": -13.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-02-05T14:00:00Z",
+      "actual_dst": 12.0,
+      "predicted_dst": 10.69,
+      "persistence_dst": 13.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-02-24T02:00:00Z",
+      "actual_dst": 3.0,
+      "predicted_dst": -8.61,
+      "persistence_dst": -1.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-02-26T21:00:00Z",
+      "actual_dst": -53.0,
+      "predicted_dst": -44.04,
+      "persistence_dst": -38.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-02-28T03:00:00Z",
+      "actual_dst": -77.0,
+      "predicted_dst": -79.11,
+      "persistence_dst": -91.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-03-15T19:00:00Z",
+      "actual_dst": -39.0,
+      "predicted_dst": -8.56,
+      "persistence_dst": 4.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-03-24T00:00:00Z",
+      "actual_dst": -144.0,
+      "predicted_dst": -137.85,
+      "persistence_dst": -135.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-04-03T21:00:00Z",
+      "actual_dst": -32.0,
+      "predicted_dst": -20.47,
+      "persistence_dst": -26.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-04-21T13:00:00Z",
+      "actual_dst": -11.0,
+      "predicted_dst": -1.12,
+      "persistence_dst": 0.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-04-23T20:00:00Z",
+      "actual_dst": -140.0,
+      "predicted_dst": -129.23,
+      "persistence_dst": -129.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-04-25T01:00:00Z",
+      "actual_dst": -61.0,
+      "predicted_dst": -52.87,
+      "persistence_dst": -56.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-05-11T09:00:00Z",
+      "actual_dst": -2.0,
+      "predicted_dst": -1.69,
+      "persistence_dst": -3.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-05-29T08:00:00Z",
+      "actual_dst": -1.0,
+      "predicted_dst": -1.1,
+      "persistence_dst": 0.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-06-16T06:00:00Z",
+      "actual_dst": -72.0,
+      "predicted_dst": -53.66,
+      "persistence_dst": -65.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-06-16T09:00:00Z",
+      "actual_dst": -48.0,
+      "predicted_dst": -60.3,
+      "persistence_dst": -72.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-07-04T12:00:00Z",
+      "actual_dst": 3.0,
+      "predicted_dst": 3.45,
+      "persistence_dst": 3.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-07-22T04:00:00Z",
+      "actual_dst": -14.0,
+      "predicted_dst": -15.99,
+      "persistence_dst": -20.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-08-05T13:00:00Z",
+      "actual_dst": -68.0,
+      "predicted_dst": -56.92,
+      "persistence_dst": -71.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-08-09T14:00:00Z",
+      "actual_dst": 4.0,
+      "predicted_dst": -4.42,
+      "persistence_dst": -2.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-08-27T06:00:00Z",
+      "actual_dst": -4.0,
+      "predicted_dst": -6.36,
+      "persistence_dst": -10.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-09-14T18:00:00Z",
+      "actual_dst": -35.0,
+      "predicted_dst": -25.77,
+      "persistence_dst": -19.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-09-18T21:00:00Z",
+      "actual_dst": -51.0,
+      "predicted_dst": -48.53,
+      "persistence_dst": -57.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-10-03T17:00:00Z",
+      "actual_dst": -30.0,
+      "predicted_dst": -30.41,
+      "persistence_dst": -38.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-10-21T02:00:00Z",
+      "actual_dst": -76.0,
+      "predicted_dst": -51.88,
+      "persistence_dst": -57.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-10-22T01:00:00Z",
+      "actual_dst": -33.0,
+      "predicted_dst": -29.15,
+      "persistence_dst": -34.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-11-05T18:00:00Z",
+      "actual_dst": -159.0,
+      "predicted_dst": -144.04,
+      "persistence_dst": -154.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-11-07T00:00:00Z",
+      "actual_dst": -62.0,
+      "predicted_dst": -57.99,
+      "persistence_dst": -67.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-11-11T00:00:00Z",
+      "actual_dst": -15.0,
+      "predicted_dst": -13.09,
+      "persistence_dst": -12.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-11-26T03:00:00Z",
+      "actual_dst": -62.0,
+      "predicted_dst": -49.74,
+      "persistence_dst": -61.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-11-29T15:00:00Z",
+      "actual_dst": -4.0,
+      "predicted_dst": -8.43,
+      "persistence_dst": -12.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-12-02T11:00:00Z",
+      "actual_dst": -61.0,
+      "predicted_dst": -51.63,
+      "persistence_dst": -66.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2023-12-19T08:00:00Z",
+      "actual_dst": -27.0,
+      "predicted_dst": -26.04,
+      "persistence_dst": -30.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-01-06T00:00:00Z",
+      "actual_dst": -11.0,
+      "predicted_dst": -8.19,
+      "persistence_dst": -8.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-01-23T16:00:00Z",
+      "actual_dst": -1.0,
+      "predicted_dst": 0.7,
+      "persistence_dst": 4.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-02-10T07:00:00Z",
+      "actual_dst": 7.0,
+      "predicted_dst": 17.43,
+      "persistence_dst": 22.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-02-27T23:00:00Z",
+      "actual_dst": -4.0,
+      "predicted_dst": -6.09,
+      "persistence_dst": -7.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-03-03T20:00:00Z",
+      "actual_dst": -81.0,
+      "predicted_dst": -77.61,
+      "persistence_dst": -102.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-03-17T08:00:00Z",
+      "actual_dst": 9.0,
+      "predicted_dst": 7.31,
+      "persistence_dst": 7.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-03-24T06:00:00Z",
+      "actual_dst": -53.0,
+      "predicted_dst": -48.39,
+      "persistence_dst": -56.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-03-25T17:00:00Z",
+      "actual_dst": -66.0,
+      "predicted_dst": -54.61,
+      "persistence_dst": -63.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-04-06T10:00:00Z",
+      "actual_dst": -13.0,
+      "predicted_dst": -14.07,
+      "persistence_dst": -14.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-04-19T23:00:00Z",
+      "actual_dst": -66.0,
+      "predicted_dst": -65.12,
+      "persistence_dst": -83.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-04-25T20:00:00Z",
+      "actual_dst": -7.0,
+      "predicted_dst": -2.5,
+      "persistence_dst": -3.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-05-02T21:00:00Z",
+      "actual_dst": -55.0,
+      "predicted_dst": -50.67,
+      "persistence_dst": -67.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-05-11T17:00:00Z",
+      "actual_dst": -190.0,
+      "predicted_dst": -191.85,
+      "persistence_dst": -248.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-05-12T23:00:00Z",
+      "actual_dst": -83.0,
+      "predicted_dst": -81.49,
+      "persistence_dst": -81.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-05-16T12:00:00Z",
+      "actual_dst": -73.0,
+      "predicted_dst": -59.8,
+      "persistence_dst": -63.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-05-18T08:00:00Z",
+      "actual_dst": -68.0,
+      "predicted_dst": -54.22,
+      "persistence_dst": -62.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-05-19T02:00:00Z",
+      "actual_dst": -42.0,
+      "predicted_dst": -31.51,
+      "persistence_dst": -34.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-06-05T18:00:00Z",
+      "actual_dst": -15.0,
+      "predicted_dst": -11.65,
+      "persistence_dst": -9.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-06-23T09:00:00Z",
+      "actual_dst": -4.0,
+      "predicted_dst": -9.45,
+      "persistence_dst": 3.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-06-28T23:00:00Z",
+      "actual_dst": -61.0,
+      "predicted_dst": -62.26,
+      "persistence_dst": -67.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-07-12T07:00:00Z",
+      "actual_dst": -6.0,
+      "predicted_dst": -0.98,
+      "persistence_dst": -2.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-07-30T00:00:00Z",
+      "actual_dst": 3.0,
+      "predicted_dst": 13.46,
+      "persistence_dst": 20.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-08-12T02:00:00Z",
+      "actual_dst": -125.0,
+      "predicted_dst": -62.18,
+      "persistence_dst": -8.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-08-13T07:00:00Z",
+      "actual_dst": -69.0,
+      "predicted_dst": -57.33,
+      "persistence_dst": -73.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-08-19T05:00:00Z",
+      "actual_dst": 2.0,
+      "predicted_dst": 0.64,
+      "persistence_dst": 3.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-09-06T14:00:00Z",
+      "actual_dst": 17.0,
+      "predicted_dst": 5.73,
+      "persistence_dst": 8.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-09-12T05:00:00Z",
+      "actual_dst": -67.0,
+      "predicted_dst": 9.82,
+      "persistence_dst": 31.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-09-13T11:00:00Z",
+      "actual_dst": -74.0,
+      "predicted_dst": -63.78,
+      "persistence_dst": -78.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-09-14T16:00:00Z",
+      "actual_dst": -51.0,
+      "predicted_dst": -42.04,
+      "persistence_dst": -51.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-09-17T18:00:00Z",
+      "actual_dst": -76.0,
+      "predicted_dst": -74.87,
+      "persistence_dst": -91.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-09-28T15:00:00Z",
+      "actual_dst": -18.0,
+      "predicted_dst": -18.08,
+      "persistence_dst": -11.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-10-08T03:00:00Z",
+      "actual_dst": -136.0,
+      "predicted_dst": -121.51,
+      "persistence_dst": -116.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-10-09T09:00:00Z",
+      "actual_dst": -52.0,
+      "predicted_dst": -48.39,
+      "persistence_dst": -57.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-10-11T15:00:00Z",
+      "actual_dst": -109.0,
+      "predicted_dst": -123.55,
+      "persistence_dst": -146.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-10-20T08:00:00Z",
+      "actual_dst": 2.0,
+      "predicted_dst": -4.99,
+      "persistence_dst": -3.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-11-06T23:00:00Z",
+      "actual_dst": -3.0,
+      "predicted_dst": -2.22,
+      "persistence_dst": 0.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-11-09T09:00:00Z",
+      "actual_dst": -101.0,
+      "predicted_dst": -58.37,
+      "persistence_dst": -50.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-11-10T20:00:00Z",
+      "actual_dst": -55.0,
+      "predicted_dst": -50.02,
+      "persistence_dst": -54.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-11-26T03:00:00Z",
+      "actual_dst": -1.0,
+      "predicted_dst": -5.76,
+      "persistence_dst": -5.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-12-13T19:00:00Z",
+      "actual_dst": -8.0,
+      "predicted_dst": -10.13,
+      "persistence_dst": -13.0
+    },
+    {
+      "horizon": "t+3h",
+      "timestamp": "2024-12-31T11:00:00Z",
+      "actual_dst": -4.0,
+      "predicted_dst": -2.89,
+      "persistence_dst": -8.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-01-01T00:00:00Z",
+      "actual_dst": -19.0,
+      "predicted_dst": -19.86,
+      "persistence_dst": -23.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-01-04T01:00:00Z",
+      "actual_dst": -54.0,
+      "predicted_dst": -26.83,
+      "persistence_dst": -5.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-01-18T22:00:00Z",
+      "actual_dst": -8.0,
+      "predicted_dst": -7.13,
+      "persistence_dst": -13.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-02-05T14:00:00Z",
+      "actual_dst": 17.0,
+      "predicted_dst": 7.5,
+      "persistence_dst": 13.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-02-24T02:00:00Z",
+      "actual_dst": 0.0,
+      "predicted_dst": -14.45,
+      "persistence_dst": -1.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-02-26T18:00:00Z",
+      "actual_dst": -53.0,
+      "predicted_dst": -11.2,
+      "persistence_dst": 2.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-02-28T00:00:00Z",
+      "actual_dst": -77.0,
+      "predicted_dst": -77.59,
+      "persistence_dst": -99.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-03-15T19:00:00Z",
+      "actual_dst": -14.0,
+      "predicted_dst": -14.11,
+      "persistence_dst": 4.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-03-23T21:00:00Z",
+      "actual_dst": -144.0,
+      "predicted_dst": -97.35,
+      "persistence_dst": -86.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-04-03T21:00:00Z",
+      "actual_dst": -19.0,
+      "predicted_dst": -18.74,
+      "persistence_dst": -26.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-04-21T13:00:00Z",
+      "actual_dst": -16.0,
+      "predicted_dst": -2.93,
+      "persistence_dst": 0.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-04-23T17:00:00Z",
+      "actual_dst": -140.0,
+      "predicted_dst": -48.63,
+      "persistence_dst": -61.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-04-24T22:00:00Z",
+      "actual_dst": -61.0,
+      "predicted_dst": -57.92,
+      "persistence_dst": -59.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-05-11T09:00:00Z",
+      "actual_dst": -7.0,
+      "predicted_dst": -0.78,
+      "persistence_dst": -3.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-05-29T08:00:00Z",
+      "actual_dst": 2.0,
+      "predicted_dst": -1.85,
+      "persistence_dst": 0.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-06-16T03:00:00Z",
+      "actual_dst": -72.0,
+      "predicted_dst": -42.34,
+      "persistence_dst": -54.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-06-16T17:00:00Z",
+      "actual_dst": -42.0,
+      "predicted_dst": -40.73,
+      "persistence_dst": -58.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-07-04T12:00:00Z",
+      "actual_dst": 4.0,
+      "predicted_dst": 3.57,
+      "persistence_dst": 3.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-07-22T04:00:00Z",
+      "actual_dst": -17.0,
+      "predicted_dst": -15.02,
+      "persistence_dst": -20.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-08-05T10:00:00Z",
+      "actual_dst": -68.0,
+      "predicted_dst": -52.66,
+      "persistence_dst": -66.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-08-09T14:00:00Z",
+      "actual_dst": -1.0,
+      "predicted_dst": -7.35,
+      "persistence_dst": -2.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-08-27T06:00:00Z",
+      "actual_dst": 2.0,
+      "predicted_dst": -5.16,
+      "persistence_dst": -10.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-09-14T18:00:00Z",
+      "actual_dst": -27.0,
+      "predicted_dst": -25.48,
+      "persistence_dst": -19.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-09-18T18:00:00Z",
+      "actual_dst": -51.0,
+      "predicted_dst": -40.84,
+      "persistence_dst": -60.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-10-03T17:00:00Z",
+      "actual_dst": -25.0,
+      "predicted_dst": -27.28,
+      "persistence_dst": -38.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-10-20T23:00:00Z",
+      "actual_dst": -76.0,
+      "predicted_dst": -39.32,
+      "persistence_dst": -42.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-10-22T01:00:00Z",
+      "actual_dst": -28.0,
+      "predicted_dst": -26.08,
+      "persistence_dst": -34.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-11-05T15:00:00Z",
+      "actual_dst": -159.0,
+      "predicted_dst": -121.61,
+      "persistence_dst": -75.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-11-06T21:00:00Z",
+      "actual_dst": -62.0,
+      "predicted_dst": -56.59,
+      "persistence_dst": -61.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-11-11T00:00:00Z",
+      "actual_dst": -15.0,
+      "predicted_dst": -13.15,
+      "persistence_dst": -12.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-11-26T00:00:00Z",
+      "actual_dst": -62.0,
+      "predicted_dst": -51.9,
+      "persistence_dst": -74.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-11-29T15:00:00Z",
+      "actual_dst": -5.0,
+      "predicted_dst": -8.25,
+      "persistence_dst": -12.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-12-02T08:00:00Z",
+      "actual_dst": -61.0,
+      "predicted_dst": -48.42,
+      "persistence_dst": -73.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2023-12-19T08:00:00Z",
+      "actual_dst": -23.0,
+      "predicted_dst": -24.08,
+      "persistence_dst": -30.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-01-06T00:00:00Z",
+      "actual_dst": -7.0,
+      "predicted_dst": -7.43,
+      "persistence_dst": -8.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-01-23T16:00:00Z",
+      "actual_dst": 6.0,
+      "predicted_dst": -1.3,
+      "persistence_dst": 4.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-02-10T07:00:00Z",
+      "actual_dst": 5.0,
+      "predicted_dst": 12.99,
+      "persistence_dst": 22.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-02-27T23:00:00Z",
+      "actual_dst": -10.0,
+      "predicted_dst": -5.75,
+      "persistence_dst": -7.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-03-03T17:00:00Z",
+      "actual_dst": -81.0,
+      "predicted_dst": -72.3,
+      "persistence_dst": -99.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-03-17T08:00:00Z",
+      "actual_dst": 3.0,
+      "predicted_dst": 6.79,
+      "persistence_dst": 7.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-03-24T03:00:00Z",
+      "actual_dst": -53.0,
+      "predicted_dst": -49.46,
+      "persistence_dst": -66.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-03-25T14:00:00Z",
+      "actual_dst": -66.0,
+      "predicted_dst": -52.92,
+      "persistence_dst": -51.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-04-06T10:00:00Z",
+      "actual_dst": -16.0,
+      "predicted_dst": -13.53,
+      "persistence_dst": -14.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-04-19T20:00:00Z",
+      "actual_dst": -66.0,
+      "predicted_dst": -59.08,
+      "persistence_dst": -100.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-04-25T20:00:00Z",
+      "actual_dst": -3.0,
+      "predicted_dst": -1.48,
+      "persistence_dst": -3.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-05-02T18:00:00Z",
+      "actual_dst": -55.0,
+      "predicted_dst": -98.63,
+      "persistence_dst": -82.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-05-11T14:00:00Z",
+      "actual_dst": -190.0,
+      "predicted_dst": -218.54,
+      "persistence_dst": -281.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-05-12T20:00:00Z",
+      "actual_dst": -83.0,
+      "predicted_dst": -67.65,
+      "persistence_dst": -75.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-05-16T09:00:00Z",
+      "actual_dst": -73.0,
+      "predicted_dst": -74.85,
+      "persistence_dst": -74.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-05-18T05:00:00Z",
+      "actual_dst": -68.0,
+      "predicted_dst": -51.4,
+      "persistence_dst": -72.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-05-19T02:00:00Z",
+      "actual_dst": -35.0,
+      "predicted_dst": -30.21,
+      "persistence_dst": -34.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-06-05T18:00:00Z",
+      "actual_dst": -14.0,
+      "predicted_dst": -12.09,
+      "persistence_dst": -9.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-06-23T09:00:00Z",
+      "actual_dst": -5.0,
+      "predicted_dst": -9.54,
+      "persistence_dst": 3.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-06-28T20:00:00Z",
+      "actual_dst": -61.0,
+      "predicted_dst": -73.55,
+      "persistence_dst": -72.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-07-12T07:00:00Z",
+      "actual_dst": -7.0,
+      "predicted_dst": -1.64,
+      "persistence_dst": -2.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-07-30T00:00:00Z",
+      "actual_dst": -14.0,
+      "predicted_dst": 1.22,
+      "persistence_dst": 20.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-08-11T23:00:00Z",
+      "actual_dst": -125.0,
+      "predicted_dst": -50.06,
+      "persistence_dst": 38.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-08-13T04:00:00Z",
+      "actual_dst": -69.0,
+      "predicted_dst": -62.53,
+      "persistence_dst": -90.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-08-19T05:00:00Z",
+      "actual_dst": 3.0,
+      "predicted_dst": -1.63,
+      "persistence_dst": 3.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-09-06T14:00:00Z",
+      "actual_dst": 3.0,
+      "predicted_dst": 1.71,
+      "persistence_dst": 8.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-09-12T02:00:00Z",
+      "actual_dst": -67.0,
+      "predicted_dst": 6.48,
+      "persistence_dst": 17.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-09-13T08:00:00Z",
+      "actual_dst": -74.0,
+      "predicted_dst": -61.08,
+      "persistence_dst": -91.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-09-14T13:00:00Z",
+      "actual_dst": -51.0,
+      "predicted_dst": -39.75,
+      "persistence_dst": -53.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-09-17T15:00:00Z",
+      "actual_dst": -76.0,
+      "predicted_dst": -67.41,
+      "persistence_dst": -91.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-09-28T15:00:00Z",
+      "actual_dst": -16.0,
+      "predicted_dst": -19.96,
+      "persistence_dst": -11.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-10-08T00:00:00Z",
+      "actual_dst": -136.0,
+      "predicted_dst": -86.9,
+      "persistence_dst": -95.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-10-09T06:00:00Z",
+      "actual_dst": -52.0,
+      "predicted_dst": -52.73,
+      "persistence_dst": -66.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-10-11T12:00:00Z",
+      "actual_dst": -109.0,
+      "predicted_dst": -138.02,
+      "persistence_dst": -189.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-10-20T08:00:00Z",
+      "actual_dst": 2.0,
+      "predicted_dst": -8.67,
+      "persistence_dst": -3.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-11-06T23:00:00Z",
+      "actual_dst": -4.0,
+      "predicted_dst": -4.9,
+      "persistence_dst": 0.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-11-09T06:00:00Z",
+      "actual_dst": -101.0,
+      "predicted_dst": -44.04,
+      "persistence_dst": -50.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-11-10T17:00:00Z",
+      "actual_dst": -55.0,
+      "predicted_dst": -49.66,
+      "persistence_dst": -60.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-11-26T03:00:00Z",
+      "actual_dst": -1.0,
+      "predicted_dst": -6.46,
+      "persistence_dst": -5.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-12-13T19:00:00Z",
+      "actual_dst": -3.0,
+      "predicted_dst": -7.89,
+      "persistence_dst": -13.0
+    },
+    {
+      "horizon": "t+6h",
+      "timestamp": "2024-12-31T11:00:00Z",
+      "actual_dst": 17.0,
+      "predicted_dst": -2.24,
+      "persistence_dst": -8.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-01-01T00:00:00Z",
+      "actual_dst": -17.0,
+      "predicted_dst": -20.29,
+      "persistence_dst": -23.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-01-03T19:00:00Z",
+      "actual_dst": -54.0,
+      "predicted_dst": -12.83,
+      "persistence_dst": -14.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-01-18T22:00:00Z",
+      "actual_dst": -18.0,
+      "predicted_dst": -7.46,
+      "persistence_dst": -13.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-02-05T14:00:00Z",
+      "actual_dst": 7.0,
+      "predicted_dst": 2.57,
+      "persistence_dst": 13.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-02-24T02:00:00Z",
+      "actual_dst": -2.0,
+      "predicted_dst": -23.27,
+      "persistence_dst": -1.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-02-26T12:00:00Z",
+      "actual_dst": -53.0,
+      "predicted_dst": -11.03,
+      "persistence_dst": -12.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-02-27T18:00:00Z",
+      "actual_dst": -77.0,
+      "predicted_dst": -76.57,
+      "persistence_dst": -96.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-03-15T19:00:00Z",
+      "actual_dst": -20.0,
+      "predicted_dst": -20.29,
+      "persistence_dst": 4.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-03-23T15:00:00Z",
+      "actual_dst": -144.0,
+      "predicted_dst": -25.83,
+      "persistence_dst": -56.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-04-03T21:00:00Z",
+      "actual_dst": -12.0,
+      "predicted_dst": -18.63,
+      "persistence_dst": -26.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-04-21T13:00:00Z",
+      "actual_dst": -29.0,
+      "predicted_dst": -5.15,
+      "persistence_dst": 0.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-04-23T11:00:00Z",
+      "actual_dst": -140.0,
+      "predicted_dst": -23.61,
+      "persistence_dst": -30.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-04-24T16:00:00Z",
+      "actual_dst": -61.0,
+      "predicted_dst": -58.88,
+      "persistence_dst": -96.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-05-11T09:00:00Z",
+      "actual_dst": -9.0,
+      "predicted_dst": -2.12,
+      "persistence_dst": -3.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-05-29T08:00:00Z",
+      "actual_dst": 1.0,
+      "predicted_dst": -2.79,
+      "persistence_dst": 0.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-06-15T21:00:00Z",
+      "actual_dst": -72.0,
+      "predicted_dst": -26.8,
+      "persistence_dst": -37.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-06-16T17:00:00Z",
+      "actual_dst": -38.0,
+      "predicted_dst": -36.59,
+      "persistence_dst": -58.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-07-04T12:00:00Z",
+      "actual_dst": 9.0,
+      "predicted_dst": 3.39,
+      "persistence_dst": 3.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-07-22T04:00:00Z",
+      "actual_dst": -10.0,
+      "predicted_dst": -14.9,
+      "persistence_dst": -20.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-08-05T04:00:00Z",
+      "actual_dst": -68.0,
+      "predicted_dst": -43.6,
+      "persistence_dst": -69.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-08-09T14:00:00Z",
+      "actual_dst": -11.0,
+      "predicted_dst": -9.73,
+      "persistence_dst": -2.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-08-27T06:00:00Z",
+      "actual_dst": -3.0,
+      "predicted_dst": -3.59,
+      "persistence_dst": -10.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-09-14T18:00:00Z",
+      "actual_dst": -14.0,
+      "predicted_dst": -18.03,
+      "persistence_dst": -19.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-09-18T12:00:00Z",
+      "actual_dst": -51.0,
+      "predicted_dst": -11.31,
+      "persistence_dst": -15.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-10-03T17:00:00Z",
+      "actual_dst": -23.0,
+      "predicted_dst": -22.48,
+      "persistence_dst": -38.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-10-20T17:00:00Z",
+      "actual_dst": -76.0,
+      "predicted_dst": -6.29,
+      "persistence_dst": -2.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-10-22T01:00:00Z",
+      "actual_dst": -24.0,
+      "predicted_dst": -19.04,
+      "persistence_dst": -34.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-11-05T09:00:00Z",
+      "actual_dst": -159.0,
+      "predicted_dst": -30.08,
+      "persistence_dst": -1.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-11-06T15:00:00Z",
+      "actual_dst": -62.0,
+      "predicted_dst": -59.01,
+      "persistence_dst": -68.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-11-11T00:00:00Z",
+      "actual_dst": -13.0,
+      "predicted_dst": -13.21,
+      "persistence_dst": -12.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-11-25T18:00:00Z",
+      "actual_dst": -62.0,
+      "predicted_dst": -40.75,
+      "persistence_dst": -82.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-11-29T15:00:00Z",
+      "actual_dst": -9.0,
+      "predicted_dst": -8.2,
+      "persistence_dst": -12.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-12-02T02:00:00Z",
+      "actual_dst": -61.0,
+      "predicted_dst": -56.7,
+      "persistence_dst": -98.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2023-12-19T08:00:00Z",
+      "actual_dst": -17.0,
+      "predicted_dst": -22.81,
+      "persistence_dst": -30.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-01-06T00:00:00Z",
+      "actual_dst": 0.0,
+      "predicted_dst": -6.93,
+      "persistence_dst": -8.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-01-23T16:00:00Z",
+      "actual_dst": -15.0,
+      "predicted_dst": -4.54,
+      "persistence_dst": 4.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-02-10T07:00:00Z",
+      "actual_dst": 11.0,
+      "predicted_dst": 6.85,
+      "persistence_dst": 22.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-02-27T23:00:00Z",
+      "actual_dst": -18.0,
+      "predicted_dst": -5.04,
+      "persistence_dst": -7.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-03-03T11:00:00Z",
+      "actual_dst": -81.0,
+      "predicted_dst": -17.47,
+      "persistence_dst": 33.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-03-17T08:00:00Z",
+      "actual_dst": 4.0,
+      "predicted_dst": 5.5,
+      "persistence_dst": 7.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-03-23T21:00:00Z",
+      "actual_dst": -53.0,
+      "predicted_dst": -46.23,
+      "persistence_dst": -79.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-03-25T08:00:00Z",
+      "actual_dst": -66.0,
+      "predicted_dst": -61.82,
+      "persistence_dst": -63.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-04-06T10:00:00Z",
+      "actual_dst": -11.0,
+      "predicted_dst": -14.24,
+      "persistence_dst": -14.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-04-19T14:00:00Z",
+      "actual_dst": -66.0,
+      "predicted_dst": -35.38,
+      "persistence_dst": -44.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-04-25T20:00:00Z",
+      "actual_dst": -25.0,
+      "predicted_dst": 0.01,
+      "persistence_dst": -3.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-05-02T12:00:00Z",
+      "actual_dst": -55.0,
+      "predicted_dst": -15.25,
+      "persistence_dst": -3.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-05-11T08:00:00Z",
+      "actual_dst": -190.0,
+      "predicted_dst": -184.97,
+      "persistence_dst": -364.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-05-12T14:00:00Z",
+      "actual_dst": -83.0,
+      "predicted_dst": -75.76,
+      "persistence_dst": -102.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-05-16T03:00:00Z",
+      "actual_dst": -73.0,
+      "predicted_dst": -31.14,
+      "persistence_dst": -46.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-05-17T23:00:00Z",
+      "actual_dst": -68.0,
+      "predicted_dst": -46.02,
+      "persistence_dst": -88.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-05-19T02:00:00Z",
+      "actual_dst": -27.0,
+      "predicted_dst": -28.72,
+      "persistence_dst": -34.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-06-05T18:00:00Z",
+      "actual_dst": -18.0,
+      "predicted_dst": -10.43,
+      "persistence_dst": -9.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-06-23T09:00:00Z",
+      "actual_dst": -11.0,
+      "predicted_dst": -6.37,
+      "persistence_dst": 3.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-06-28T14:00:00Z",
+      "actual_dst": -61.0,
+      "predicted_dst": -67.38,
+      "persistence_dst": -68.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-07-12T07:00:00Z",
+      "actual_dst": 1.0,
+      "predicted_dst": -2.58,
+      "persistence_dst": -2.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-07-30T00:00:00Z",
+      "actual_dst": -18.0,
+      "predicted_dst": -17.13,
+      "persistence_dst": 20.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-08-11T17:00:00Z",
+      "actual_dst": -125.0,
+      "predicted_dst": -8.25,
+      "persistence_dst": 65.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-08-12T22:00:00Z",
+      "actual_dst": -69.0,
+      "predicted_dst": -62.6,
+      "persistence_dst": -127.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-08-19T05:00:00Z",
+      "actual_dst": 10.0,
+      "predicted_dst": -4.23,
+      "persistence_dst": 3.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-09-06T14:00:00Z",
+      "actual_dst": 8.0,
+      "predicted_dst": -3.14,
+      "persistence_dst": 8.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-09-11T20:00:00Z",
+      "actual_dst": -67.0,
+      "predicted_dst": -3.83,
+      "persistence_dst": 18.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-09-13T02:00:00Z",
+      "actual_dst": -74.0,
+      "predicted_dst": -35.95,
+      "persistence_dst": -88.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-09-14T07:00:00Z",
+      "actual_dst": -51.0,
+      "predicted_dst": -32.84,
+      "persistence_dst": -50.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-09-17T09:00:00Z",
+      "actual_dst": -76.0,
+      "predicted_dst": -58.0,
+      "persistence_dst": -120.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-09-28T15:00:00Z",
+      "actual_dst": -13.0,
+      "predicted_dst": -16.92,
+      "persistence_dst": -11.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-10-07T18:00:00Z",
+      "actual_dst": -136.0,
+      "predicted_dst": -53.9,
+      "persistence_dst": -71.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-10-09T00:00:00Z",
+      "actual_dst": -52.0,
+      "predicted_dst": -49.43,
+      "persistence_dst": -75.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-10-11T06:00:00Z",
+      "actual_dst": -109.0,
+      "predicted_dst": -143.27,
+      "persistence_dst": -270.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-10-20T08:00:00Z",
+      "actual_dst": 0.0,
+      "predicted_dst": -12.54,
+      "persistence_dst": -3.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-11-06T23:00:00Z",
+      "actual_dst": -6.0,
+      "predicted_dst": -6.64,
+      "persistence_dst": 0.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-11-09T00:00:00Z",
+      "actual_dst": -101.0,
+      "predicted_dst": -35.24,
+      "persistence_dst": -44.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-11-10T11:00:00Z",
+      "actual_dst": -55.0,
+      "predicted_dst": -38.32,
+      "persistence_dst": -53.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-11-26T03:00:00Z",
+      "actual_dst": 3.0,
+      "predicted_dst": -7.45,
+      "persistence_dst": -5.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-12-13T19:00:00Z",
+      "actual_dst": -17.0,
+      "predicted_dst": -5.61,
+      "persistence_dst": -13.0
+    },
+    {
+      "horizon": "t+12h",
+      "timestamp": "2024-12-31T11:00:00Z",
+      "actual_dst": -22.0,
+      "predicted_dst": -4.85,
+      "persistence_dst": -8.0
+    }
+  ]
+}

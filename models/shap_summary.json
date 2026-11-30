@@ -1,0 +1,263 @@
+{
+  "horizon": "Dst_t+1h",
+  "sample_size": 300,
+  "feature_names": [
+    "Velocity",
+    "Proton_Density",
+    "Temperature",
+    "IMF_Bx",
+    "IMF_By",
+    "IMF_Bz",
+    "B_Strength",
+    "Kp",
+    "Dst",
+    "E_y",
+    "Dynamic_Pressure",
+    "Newell_Coupling",
+    "Plasma_Beta",
+    "Thermospheric_Density_Multiplier",
+    "GIC_Risk_A_per_km",
+    "Regime_Code",
+    "Velocity_lag1",
+    "IMF_Bz_lag1",
+    "Dst_lag1",
+    "Velocity_lag3",
+    "IMF_Bz_lag3",
+    "Dst_lag3",
+    "Velocity_lag6",
+    "IMF_Bz_lag6",
+    "Dst_lag6",
+    "Velocity_rolling_mean_6h",
+    "Velocity_rolling_std_6h",
+    "Velocity_rolling_mean_24h",
+    "Velocity_rolling_std_24h",
+    "Proton_Density_rolling_mean_6h",
+    "Proton_Density_rolling_std_6h",
+    "Proton_Density_rolling_mean_24h",
+    "Proton_Density_rolling_std_24h",
+    "Temperature_rolling_mean_6h",
+    "Temperature_rolling_std_6h",
+    "Temperature_rolling_mean_24h",
+    "Temperature_rolling_std_24h",
+    "IMF_Bz_rolling_mean_6h",
+    "IMF_Bz_rolling_std_6h",
+    "IMF_Bz_rolling_mean_24h",
+    "IMF_Bz_rolling_std_24h",
+    "Dynamic_Pressure_rolling_mean_6h",
+    "Dynamic_Pressure_rolling_std_6h",
+    "Dynamic_Pressure_rolling_mean_24h",
+    "Dynamic_Pressure_rolling_std_24h",
+    "Newell_Coupling_rolling_mean_6h",
+    "Newell_Coupling_rolling_std_6h",
+    "Newell_Coupling_rolling_mean_24h",
+    "Newell_Coupling_rolling_std_24h",
+    "dBz_dt",
+    "dV_dt"
+  ],
+  "top_features": [
+    {
+      "feature": "Dst_lag1",
+      "mean_abs_shap": 1.2317
+    },
+    {
+      "feature": "Dst",
+      "mean_abs_shap": 0.4903
+    },
+    {
+      "feature": "dBz_dt",
+      "mean_abs_shap": 0.3465
+    },
+    {
+      "feature": "Dst_lag3",
+      "mean_abs_shap": 0.2723
+    },
+    {
+      "feature": "Thermospheric_Density_Multiplier",
+      "mean_abs_shap": 0.2378
+    },
+    {
+      "feature": "IMF_Bz",
+      "mean_abs_shap": 0.2367
+    },
+    {
+      "feature": "IMF_Bz_lag3",
+      "mean_abs_shap": 0.2307
+    },
+    {
+      "feature": "Dynamic_Pressure",
+      "mean_abs_shap": 0.2158
+    },
+    {
+      "feature": "Dst_lag6",
+      "mean_abs_shap": 0.1656
+    },
+    {
+      "feature": "E_y",
+      "mean_abs_shap": 0.154
+    },
+    {
+      "feature": "Newell_Coupling",
+      "mean_abs_shap": 0.1302
+    },
+    {
+      "feature": "IMF_Bz_rolling_mean_6h",
+      "mean_abs_shap": 0.1138
+    },
+    {
+      "feature": "Dynamic_Pressure_rolling_mean_6h",
+      "mean_abs_shap": 0.1001
+    },
+    {
+      "feature": "Kp",
+      "mean_abs_shap": 0.0941
+    },
+    {
+      "feature": "IMF_Bz_lag1",
+      "mean_abs_shap": 0.0856
+    },
+    {
+      "feature": "IMF_Bx",
+      "mean_abs_shap": 0.0675
+    },
+    {
+      "feature": "Velocity",
+      "mean_abs_shap": 0.0647
+    },
+    {
+      "feature": "dV_dt",
+      "mean_abs_shap": 0.0531
+    },
+    {
+      "feature": "Temperature",
+      "mean_abs_shap": 0.0475
+    },
+    {
+      "feature": "IMF_By",
+      "mean_abs_shap": 0.0457
+    },
+    {
+      "feature": "B_Strength",
+      "mean_abs_shap": 0.042
+    },
+    {
+      "feature": "Velocity_lag1",
+      "mean_abs_shap": 0.0397
+    },
+    {
+      "feature": "Temperature_rolling_mean_6h",
+      "mean_abs_shap": 0.0395
+    },
+    {
+      "feature": "Velocity_rolling_std_24h",
+      "mean_abs_shap": 0.0363
+    },
+    {
+      "feature": "Newell_Coupling_rolling_std_24h",
+      "mean_abs_shap": 0.0328
+    },
+    {
+      "feature": "Velocity_rolling_mean_24h",
+      "mean_abs_shap": 0.0323
+    },
+    {
+      "feature": "IMF_Bz_lag6",
+      "mean_abs_shap": 0.0321
+    },
+    {
+      "feature": "GIC_Risk_A_per_km",
+      "mean_abs_shap": 0.0304
+    },
+    {
+      "feature": "Proton_Density_rolling_std_6h",
+      "mean_abs_shap": 0.0301
+    },
+    {
+      "feature": "Proton_Density",
+      "mean_abs_shap": 0.0295
+    },
+    {
+      "feature": "IMF_Bz_rolling_mean_24h",
+      "mean_abs_shap": 0.0266
+    },
+    {
+      "feature": "Newell_Coupling_rolling_std_6h",
+      "mean_abs_shap": 0.0266
+    },
+    {
+      "feature": "Proton_Density_rolling_mean_24h",
+      "mean_abs_shap": 0.0229
+    },
+    {
+      "feature": "Newell_Coupling_rolling_mean_24h",
+      "mean_abs_shap": 0.0224
+    },
+    {
+      "feature": "Plasma_Beta",
+      "mean_abs_shap": 0.0215
+    },
+    {
+      "feature": "Dynamic_Pressure_rolling_mean_24h",
+      "mean_abs_shap": 0.0208
+    },
+    {
+      "feature": "Dynamic_Pressure_rolling_std_6h",
+      "mean_abs_shap": 0.0192
+    },
+    {
+      "feature": "Velocity_lag6",
+      "mean_abs_shap": 0.0187
+    },
+    {
+      "feature": "Newell_Coupling_rolling_mean_6h",
+      "mean_abs_shap": 0.0164
+    },
+    {
+      "feature": "Temperature_rolling_std_6h",
+      "mean_abs_shap": 0.0152
+    },
+    {
+      "feature": "IMF_Bz_rolling_std_6h",
+      "mean_abs_shap": 0.0152
+    },
+    {
+      "feature": "Proton_Density_rolling_mean_6h",
+      "mean_abs_shap": 0.0151
+    },
+    {
+      "feature": "IMF_Bz_rolling_std_24h",
+      "mean_abs_shap": 0.0149
+    },
+    {
+      "feature": "Velocity_rolling_std_6h",
+      "mean_abs_shap": 0.0138
+    },
+    {
+      "feature": "Proton_Density_rolling_std_24h",
+      "mean_abs_shap": 0.0136
+    },
+    {
+      "feature": "Dynamic_Pressure_rolling_std_24h",
+      "mean_abs_shap": 0.0126
+    },
+    {
+      "feature": "Velocity_lag3",
+      "mean_abs_shap": 0.01
+    },
+    {
+      "feature": "Velocity_rolling_mean_6h",
+      "mean_abs_shap": 0.0091
+    },
+    {
+      "feature": "Temperature_rolling_mean_24h",
+      "mean_abs_shap": 0.0082
+    },
+    {
+      "feature": "Temperature_rolling_std_24h",
+      "mean_abs_shap": 0.0065
+    },
+    {
+      "feature": "Regime_Code",
+      "mean_abs_shap": 0.0042
+    }
+  ]
+}

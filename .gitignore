@@ -1,0 +1,18 @@
+# Frontend dependencies & build artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Python bytecode & test caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Raw downloaded NASA OMNI2 cache & legacy archive
+data/raw_omni/
+_archive/
+
+# Environment & secrets
+.env
+.venv/
+venv/
